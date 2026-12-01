@@ -124,5 +124,5 @@ rota_segura(Origem, Destino) :-
     \+ sitiada(Z),
     rota_segura(Z, Destino).
 %Query 4:
-% ?- rota_segura(solaris, Destino).
-% ?- rota_segura(solaris, forte_cinza).
+%rota_segura(solaris, Destino).
+%rota_segura(solaris, forte_cinza).
